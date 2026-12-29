@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saya Launcher</title>
+<meta name="description" content="A lightweight Windows launcher for Minecraft: Java Edition, in development.">
+<style>
+:root{--bg:#e9ece6;--ink:#1d241f;--soft:#4f5a52;--green:#2f6b45;--line:#b9c2b8}
+@media (prefers-color-scheme:dark){:root{--bg:#171d19;--ink:#e6ebe4;--soft:#a7b2a8;--green:#7fc495;--line:#38443b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:64px 24px}
+h1{font-size:clamp(3rem,14vw,5.5rem);line-height:1;margin:0 0 16px;letter-spacing:-.03em}
+h2{font-size:1.15rem;margin:40px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+a{color:var(--green)}
+footer{margin-top:48px;font-size:.85rem;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<h1>Saya</h1>
+<p>A lightweight Windows launcher for Minecraft: Java Edition, written in C#. It is a personal project, currently in development.</p>
+
+<h2>Planned features</h2>
+<ul>
+<li>Sign in with your own Microsoft account</li>
+<li>Check that the account owns Minecraft: Java Edition</li>
+<li>Download the game from Mojang’s official servers and launch it</li>
+<li>A simple interface without animations or a loading screen</li>
+</ul>
+<h2>Saya PvP mod</h2>
+<p>Saya also includes a separate PvP mod for Minecraft 1.8.9. It adds on-screen information and visual settings, all configured from one in-game menu.</p>
+<ul>
+<li>Potion Effects: active effects and the time left</li>
+<li>Armor Status: the state of your armor</li>
+<li>Toggle Sprint and toggle sneak</li>
+<li>FPS, CPS and coordinates on screen</li>
+<li>Scoreboard, Time Changer, 1.7 Visuals and Motion Blur</li>
+<li>Movable and resizable HUD elements, with profiles</li>
+</ul>
+<figure style="margin:32px 0"><img src="saya-menu.png" alt="Saya in-game settings menu" style="max-width:100%;height:auto"><figcaption style="font-size:.85rem;color:var(--soft)">The in-game menu of the Saya mod.</figcaption></figure>
+<h2>Privacy</h2>
+<p>Saya has no analytics or ads. Sign-in happens through Microsoft, and Saya never asks for or sees your password. Session data is meant to stay on your computer.</p>
+<footer>Saya is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.</footer>
+</main>
+</body>
+</html>
